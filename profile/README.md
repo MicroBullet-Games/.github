@@ -14,6 +14,6 @@ Independent game studio founded by [@P374R](https://github.com/P374R). We build 
 ---
 
 ### Links & Contact
-* **itch.io Studio:** [microbulletgames.itch.io](https://microbulletgames.itch.io)
+* **itch.io Studio:** [microbullet-games.itch.io](https://microbullet-games.itch.io)
 * **Lead Developer:** [@P374R](https://github.com/P374R)
 * **Contact:** `p374r.dev@gmail.com`
