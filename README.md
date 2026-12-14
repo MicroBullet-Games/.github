@@ -1,1 +1,19 @@
-# .github
+# MicroBullet Games
+
+Independent game studio founded by [@P374R](https://github.com/P374R). We build fast, replayable indie games in Godot.
+
+---
+
+### Our Games
+
+| Game | Genre | Links |
+| :--- | :--- | :--- |
+| **BlockTube** | Voxel Sandbox | [Play on itch.io](https://p374r.itch.io/blocktube) |
+| **SteepLeap** | Platformer | [Play on itch.io]((https://p374r.itch.io/steepleap) |
+
+---
+
+### Links & Contact
+* **itch.io Studio:** [microbulletgames.itch.io](https://microbulletgames.itch.io)
+* **Lead Developer:** [@P374R](https://github.com/P374R)
+* **Contact:** `p374r.dev@gmail.com`
