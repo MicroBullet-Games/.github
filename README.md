@@ -9,7 +9,7 @@ Independent game studio founded by [@P374R](https://github.com/P374R). We build 
 | Game | Genre | Links |
 | :--- | :--- | :--- |
 | **BlockTube** | Voxel Sandbox | [Play on itch.io](https://p374r.itch.io/blocktube) |
-| **SteepLeap** | Platformer | [Play on itch.io]((https://p374r.itch.io/steepleap) |
+| **SteepLeap** | Platformer | [Play on itch.io](https://p374r.itch.io/steepleap) |
 
 ---
 
